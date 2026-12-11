@@ -26,8 +26,7 @@ export const projects = [
     description:
       "Reprise d'un jeu éducatif React/Electron codé sans méthode : registre de dette, tests de caractérisation, CI, refactorisations ciblées et nouvelles fonctionnalités.",
     tech: ['React', 'Electron', 'Vitest', 'GitHub Actions', 'ESLint', 'Refactoring', 'Tests de caractérisation', 'ADR'],
-    // Private repository: no public link.
-    github: null,
+    github: 'https://github.com/arayed-khaled2/Codewash',
   },
   {
     id: 'persona',
@@ -38,8 +37,7 @@ export const projects = [
     description:
       'Service de newsletter personnalisée sans interface, entièrement piloté par un chatbot dans n8n, avec sélection et résumé des articles par un agent IA.',
     tech: ['n8n', 'Groq', 'LLM', 'Sécurité', 'RGPD', 'scrypt', 'Prompt injection'],
-    // Private repository: no public link.
-    github: null,
+    github: 'https://github.com/arayed-khaled2/Persona',
   },
   {
     id: 'sentinel-x',
@@ -50,8 +48,7 @@ export const projects = [
     description:
       'Rendre une application web observable en temps réel et détecter des attaques avec Wazuh, Prometheus et Grafana.',
     tech: ['Node.js', 'Express', 'Wazuh', 'Prometheus', 'Grafana', 'Docker', 'Docker Compose', 'Jest', 'Supertest', 'JSON logging', 'MITRE ATT&CK', 'Hydra'],
-    // Private repository (Epitech organization): no public link.
-    github: null,
+    github: 'https://github.com/arayed-khaled2/Sentinel-X',
   },
   {
     id: 'codename',
@@ -61,7 +58,7 @@ export const projects = [
     description:
       "Durcissement d'un agent Ollama (granite3.1-moe:3b) qui garde un secret derrière un mot de passe, puis conception de 5 prompts d'extraction issus de familles de prompt injection différentes. L'agent a résisté à 3 attaques sur 5.",
     tech: ['Ollama', 'granite3.1-moe:3b', 'LLM', 'Prompt injection'],
-    github: null,
+    github: 'https://github.com/arayed-khaled2/Codename',
   },
   {
     id: 'exegol',
@@ -81,7 +78,7 @@ export const projects = [
     description:
       'Jeu de rôle 2D au tour par tour en Java avec JavaFX. IA des ennemis et système de combat. Conception UML, tests et Javadoc.',
     tech: ['Java', 'JavaFX', 'POO', 'UML'],
-    github: null,
+    github: 'https://github.com/arayed-khaled2/The-K-Game',
   },
   {
     id: 'hack-and-juice',
