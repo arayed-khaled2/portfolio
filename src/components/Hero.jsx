@@ -15,7 +15,7 @@ export default function Hero() {
             Étudiant en cybersécurité. Je teste ce que je construis.
           </h1>
           <p style={{ color: colors.muted, fontSize: '18px', marginBottom: '40px' }}>
-            Epitech Paris, 2e année. Pentest web, CTF et sécurité des LLM.
+            Epitech Paris, 2e année. Pentest web, OSINT, détection d'attaques et sécurité des LLM.
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '16px 28px' }}>
             <a href={CV_URL} download className="btn-primary"

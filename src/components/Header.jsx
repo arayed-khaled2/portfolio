@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 import { colors, fonts, container, CV_URL } from '../theme'
 
 const navLinks = [
@@ -15,13 +16,13 @@ export default function Header() {
         ...container, minHeight: '72px', paddingTop: '16px', paddingBottom: '16px',
         display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '12px 32px',
       }}>
-        <a href="#top" style={{ fontFamily: fonts.serif, fontSize: '24px', fontWeight: 500, textDecoration: 'none' }}>
+        <Link to="/" style={{ fontFamily: fonts.serif, fontSize: '24px', fontWeight: 500, textDecoration: 'none' }}>
           Khaled Arayed
-        </a>
+        </Link>
         <nav aria-label="Navigation principale">
           <ul style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '8px 24px', fontSize: '15px', fontWeight: 500 }}>
             {navLinks.map(l => (
-              <li key={l.href}><a className="nav-link" href={l.href}>{l.label}</a></li>
+              <li key={l.href}><Link className="nav-link" to={{ pathname: '/', hash: l.href }}>{l.label}</Link></li>
             ))}
             <li>
               <a href={CV_URL} target="_blank" rel="noopener noreferrer"

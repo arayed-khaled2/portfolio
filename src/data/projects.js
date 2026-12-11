@@ -2,7 +2,57 @@
 // `year` is the group heading: projects sharing the same `year` are shown together,
 // and groups appear in the order of their first project in this list.
 // `github` is optional: set it to null to hide the "Code sur GitHub" link.
+// `role` is optional: shown under the period.
+// A project with an entry in caseStudies.js gets a "Lire l'étude de cas →" link.
 export const projects = [
+  {
+    id: 'needle-in-a-haystack',
+    year: '2e année · 2026–2027',
+    period: 'Nov.–déc. 2026 · binôme',
+    role: 'Analyse des traces\u00A0: géolocalisation, métadonnées, chronologie, mindmap',
+    title: 'Needle in a Haystack, enquête OSINT',
+    description:
+      'Enquête OSINT passive pour une cliente fictive : établir qui utilise sa voiture à son insu, uniquement à partir de sources ouvertes, avec un rapport entièrement sourcé.',
+    tech: ['OSINT', 'Mastodon API', 'curl', 'jq', 'Python', 'EXIF', 'Géolocalisation', 'SunCalc', 'Cartoradio', 'draw.io'],
+    // Private repository; investigation details stay confidential.
+    github: null,
+  },
+  {
+    id: 'codewash',
+    year: '2e année · 2026–2027',
+    period: 'Nov.–déc. 2026 · binôme',
+    role: 'Dette technique, filet de sécurité et refactorisation',
+    title: "CodeWash, reprise d'un jeu legacy",
+    description:
+      "Reprise d'un jeu éducatif React/Electron codé sans méthode : registre de dette, tests de caractérisation, CI, refactorisations ciblées et nouvelles fonctionnalités.",
+    tech: ['React', 'Electron', 'Vitest', 'GitHub Actions', 'ESLint', 'Refactoring', 'Tests de caractérisation', 'ADR'],
+    // Private repository: no public link.
+    github: null,
+  },
+  {
+    id: 'persona',
+    year: '2e année · 2026–2027',
+    period: 'Nov. 2026 · binôme',
+    role: 'Sécurité, authentification et RGPD',
+    title: 'Persona, newsletter IA par chatbot',
+    description:
+      'Service de newsletter personnalisée sans interface, entièrement piloté par un chatbot dans n8n, avec sélection et résumé des articles par un agent IA.',
+    tech: ['n8n', 'Groq', 'LLM', 'Sécurité', 'RGPD', 'scrypt', 'Prompt injection'],
+    // Private repository: no public link.
+    github: null,
+  },
+  {
+    id: 'sentinel-x',
+    year: '2e année · 2026–2027',
+    period: 'Oct.–nov. 2026 · équipe de 3',
+    role: 'Développeur / Observabilité',
+    title: "Sentinel X, observabilité et détection d'attaques (SIEM)",
+    description:
+      'Rendre une application web observable en temps réel et détecter des attaques avec Wazuh, Prometheus et Grafana.',
+    tech: ['Node.js', 'Express', 'Wazuh', 'Prometheus', 'Grafana', 'Docker', 'Docker Compose', 'Jest', 'Supertest', 'JSON logging', 'MITRE ATT&CK', 'Hydra'],
+    // Private repository (Epitech organization): no public link.
+    github: null,
+  },
   {
     id: 'codename',
     year: '2e année · 2026–2027',
@@ -21,15 +71,6 @@ export const projects = [
     description:
       "5 challenges de type CTF Boot2Root résolus et documentés : méthodologie, outils, commandes. Démarche présentée lors d'une soutenance orale. Les write-ups ne sont pas publiés, conformément à la règle du projet.",
     tech: ['Exegol', 'CTF', 'Boot2Root', 'Pentest'],
-    github: null,
-  },
-  {
-    id: 'sentinel-x',
-    year: '2e année · 2026–2027',
-    period: '2026 · en cours · équipe de 3',
-    title: 'Sentinel X, supervision de sécurité',
-    description: "Projet d'équipe autour d'un SIEM Wazuh, avec Prometheus et Grafana, sous Docker.",
-    tech: ['Wazuh', 'Prometheus', 'Grafana', 'Docker'],
     github: null,
   },
   {
